@@ -1,0 +1,6 @@
+{
+  "name": "Language Translation Tool",
+  "description": "A premium, modern, and highly polished language translation platform powered by server-side Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
